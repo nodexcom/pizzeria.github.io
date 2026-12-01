@@ -146,15 +146,15 @@ body:has(:checked) header label::before {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 50px;
+  font-size: 22px;
   font-weight: 800;
   color: var(--red);
   letter-spacing: 1.5px;
 }
 
 .logo img {
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   object-fit: contain;
 }
 
